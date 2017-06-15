@@ -84,12 +84,14 @@ locale: Cannot set LC_ALL to default locale: No such file or directory
 ```
 
 **realizar os procedimentos abaixo:**
-```
-$ apt-­get install locales
+```BASH
+export LANGUAGE=pt_BR.UTF-8
+export LC_ALL=en_US.UTF-8
+export LANG=pt_BR.UTF-8
+export LC_TYPE=pt_BR.UTF-8
 
-$ locale­-gen pt_BR pt_BR.UTF-­8
-
-$ dpkg­-reconfigure locales
+sudo locale-gen
+sudo dpkg-reconfigure locales
 ```
 
 **Atualize o sistema:**
