@@ -62,6 +62,10 @@ $ vagrant halt
 
 
 ### :heavy_check_mark: Exportando a BOX
+```BASH
+$ vagrant package
+```
+
 
 ### :heavy_check_mark: Corrigindo erro ao acessar ssh
 
