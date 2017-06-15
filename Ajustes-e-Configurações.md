@@ -1,4 +1,4 @@
-# :heavy_check_mark: EXIBIR GIT BRANCH ATUAL NO TERMINAL LINUX
+### :heavy_check_mark: EXIBIR GIT BRANCH ATUAL NO TERMINAL LINUX
 
 ```BASH
 nano ~/.bashrc
