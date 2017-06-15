@@ -33,11 +33,13 @@ VAGRANTFILE_API_VERSION = "2"
 Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
 
       config.vm.network "forwarded_port", guest: 80, host: 8080
-      
+
       # daqui para baixo é opcional
-      config.vm.hostname = "suavm.seudominio"
-      config.vm.box = "centos6x64pl"
-      
+      config.vm.hostname = "apache.hacklab"
+      config.vm.box = "centos6x64"
+      config.vm.network "private_network", ip: "192.168.200.20"
+      config.vm.synced_folder "/Users/gutocarvalho/vagrant/projects/meuprojeto", "/srv/sites"
+
       config.vm.provider "virtualbox" do |virtualbox|
           virtualbox.customize [ "modifyvm", :id, "--cpus", "1" ]
           virtualbox.customize [ "modifyvm", :id, "--memory", "600" ]
