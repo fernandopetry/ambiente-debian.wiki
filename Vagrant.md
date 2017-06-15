@@ -92,6 +92,9 @@ export LC_TYPE=pt_BR.UTF-8
 
 sudo locale-gen
 sudo dpkg-reconfigure locales
+
+# versão 1 linha
+export LANGUAGE=pt_BR.UTF-8 && export LC_ALL=en_US.UTF-8 && export LANG=pt_BR.UTF-8 && export LC_TYPE=pt_BR.UTF-8 && sudo locale-gen && sudo dpkg-reconfigure locales
 ```
 
 **Atualize o sistema:**
