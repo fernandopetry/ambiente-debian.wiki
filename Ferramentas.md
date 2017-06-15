@@ -4,6 +4,8 @@ O [DBeaver](http://dbeaver.jkiss.org/download/) é uma ótima ferramenta para tr
 
 O [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) também é uma ótima ferramenta para trabalhar com o SGDB MySQL, com ele pode-se criar o MER do banco de dados e gerar o script de criação do banco baseado no MER.
 
+O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
+ 
 ### :heavy_check_mark: IDE
 
 O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HTML, CSS, Javascript, Java e outros.
