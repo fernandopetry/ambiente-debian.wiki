@@ -80,19 +80,20 @@ locale: Cannot set LC_ALL to default locale: No such file or directory
 ```
 
 **realizar os procedimentos abaixo:**
+```
+$ apt-­get install locales
 
-# apt-­get install locales
+$ locale­-gen pt_BR pt_BR.UTF-­8
 
-# locale­-gen pt_BR pt_BR.UTF-­8
-
-# dpkg­-reconfigure locales
+$ dpkg­-reconfigure locales
+```
 
 **Atualize o sistema:**
 
-# apt-­get dist-­upgrade
+`$ apt-­get dist-­upgrade`
 
 **Configure o fuso horário**
 
-# dpkg-reconfigure tzdata
+`$ dpkg-reconfigure tzdata`
 
 OBS.: Selecione America e São Paulo.
