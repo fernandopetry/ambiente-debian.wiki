@@ -62,3 +62,37 @@ $ vagrant halt
 
 
 ### :heavy_check_mark: Exportando a BOX
+
+### :heavy_check_mark: Corrigindo erro ao acessar ssh
+
+Para resolver este erro:
+```
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+    LANGUAGE = (unset),
+    LC_ALL = (unset),
+    LANG = "en_US.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+locale: Cannot set LC_CTYPE to default locale: No such file or directory
+locale: Cannot set LC_MESSAGES to default locale: No such file or directory
+locale: Cannot set LC_ALL to default locale: No such file or directory
+```
+
+**realizar os procedimentos abaixo:**
+
+# apt-­get install locales
+
+# locale­-gen pt_BR pt_BR.UTF-­8
+
+# dpkg­-reconfigure locales
+
+**Atualize o sistema:**
+
+# apt-­get dist-­upgrade
+
+**Configure o fuso horário**
+
+# dpkg-reconfigure tzdata
+
+OBS.: Selecione America e São Paulo.
