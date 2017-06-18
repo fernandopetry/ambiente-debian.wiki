@@ -12,3 +12,17 @@ O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HT
 - :paperclip: Plugin [Zen Coding](http://plugins.netbeans.org/plugin/41792/zen-coding), uma forma de escrever HTML de forma abreviada. Aprenda a [Abbreviations Syntax](https://docs.emmet.io/abbreviations/syntax/)
 
 O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
+
+### :heavy_check_mark: Extensões Google Chrome
+
+- O [IP Whois & Flags Chrome & Websites Rating](https://chrome.google.com/webstore/detail/ip-whois-flags-chrome-web/kmdfbacgombndnllogoijhnggalgmkon?hl=pt-BR) é uma extensão que mostra detalhes do servidor do site que você acessa.
+
+- O [MeasureIt](https://chrome.google.com/webstore/detail/measureit/pokhcahijjfkdccinalifdifljglhclm?hl=pt-BR) é uma extensão para medir itens na tela.
+
+- O [Copiar como texto simples - amaz.in/g](https://chrome.google.com/webstore/detail/copy-as-plain-text-amazin/mkkcgjeddgdnikkeoinjgbocghokolck?hl=pt-BR) é uma extensão para copiar textos da internet livre de formatação.
+
+- O [All-in-One Messenger](https://chrome.google.com/webstore/detail/all-in-one-messenger/lainlkmlgipednloilifbppmhdocjbda?hl=pt-BR) é uma extensão que lhe possibilita conectar vários clientes de mensagem, como: Skype, Telegran, WhatsApp, Messeger e outros.
+
+- O [Google Tradutor](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=pt-BR) é uma extensão que lhe ajuda com traduções em sites.
+
+- O [Nimbus Screenshot](https://chrome.google.com/webstore/detail/nimbus-screenshot-screen/bpconcjcammlapcogcnnelfmaeghhagj?hl=pt-BR) ajuda você a salvar framentos ou páginas inteiras da web em imagem.
