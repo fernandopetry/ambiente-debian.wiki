@@ -10,6 +10,7 @@ O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HT
 
 - :paperclip: Plugin [Darcula Look & Feel Theme](http://plugins.netbeans.org/plugin/62424/darcula-laf-for-netbeans), para deixar a IDE escura
 - :paperclip: Plugin [Zen Coding](http://plugins.netbeans.org/plugin/41792/zen-coding), uma forma de escrever HTML de forma abreviada. Aprenda a [Abbreviations Syntax](https://docs.emmet.io/abbreviations/syntax/)
+- :paperclip: Plugin [PHP Enhancements](http://plugins.netbeans.org/plugin/51791/php-enhancements) para fazer a conversão para HTML entities e vice versa
 
 O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
 
