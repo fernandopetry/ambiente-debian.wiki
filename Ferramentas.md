@@ -16,14 +16,14 @@ O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
 
 O [PHPStorm]() é uma IDE paga, porém muito interessante.
 
-*Como instalar o JAVA*
+**Como instalar o JAVA**
 ```SHELL
 sudo apt-get purge openjdk*
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
-*Como instalar p PHPStorm* 
+**Como instalar o PHPStorm** 
 ```SHELL
 $ wget https://download-cf.jetbrains.com/webide/PhpStorm-2016.1.2.tar.gz
 $ tar xfvz Phpstorm-2016.1.2.tar.gz 
