@@ -31,9 +31,10 @@ $ mv Phpstorm-2016.1.2.tar.gz /opt/phpstorm
 $ ln -s /opt/phpstorm/bin/phpstorm.sh /usr/local/bin/phpstorm
 ```
 
-Now you can run php storm via terminal
+*Rodando via terminal*
+```SHELL
 $ phpstorm
-
+```
 
 ### :heavy_check_mark: Extensões Google Chrome
 
