@@ -14,6 +14,27 @@ O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HT
 
 O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
 
+O [PHPStorm]() é uma IDE paga, porém muito interessante.
+
+*Como instalar o JAVA*
+```SHELL
+sudo apt-get purge openjdk*
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
+*Como instalar p PHPStorm* 
+```SHELL
+$ wget https://download-cf.jetbrains.com/webide/PhpStorm-2016.1.2.tar.gz
+$ tar xfvz Phpstorm-2016.1.2.tar.gz 
+$ mv Phpstorm-2016.1.2.tar.gz /opt/phpstorm 
+$ ln -s /opt/phpstorm/bin/phpstorm.sh /usr/local/bin/phpstorm
+```
+
+Now you can run php storm via terminal
+$ phpstorm
+
+
 ### :heavy_check_mark: Extensões Google Chrome
 
 - O [IP Whois & Flags Chrome & Websites Rating](https://chrome.google.com/webstore/detail/ip-whois-flags-chrome-web/kmdfbacgombndnllogoijhnggalgmkon?hl=pt-BR) é uma extensão que mostra detalhes do servidor do site que você acessa.
