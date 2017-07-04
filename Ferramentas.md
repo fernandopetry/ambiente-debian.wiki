@@ -14,7 +14,7 @@ O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HT
 
 O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
 
-O [PHPStorm]() é uma IDE paga, porém muito interessante.
+O [PHPStorm](https://www.jetbrains.com/phpstorm/) é uma IDE paga, porém muito interessante.
 
 **Como instalar o JAVA**
 ```SHELL
