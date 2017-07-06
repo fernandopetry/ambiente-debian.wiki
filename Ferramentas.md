@@ -49,3 +49,7 @@ $ phpstorm
 - O [Google Tradutor](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=pt-BR) é uma extensão que lhe ajuda com traduções em sites.
 
 - O [Nimbus Screenshot](https://chrome.google.com/webstore/detail/nimbus-screenshot-screen/bpconcjcammlapcogcnnelfmaeghhagj?hl=pt-BR) ajuda você a salvar framentos ou páginas inteiras da web em imagem.
+
+### BrowserSync
+
+O [BrouserSync](https://www.browsersync.io) é uma ferramenta para atualizar uma url sempre que salvar um arquivo.
