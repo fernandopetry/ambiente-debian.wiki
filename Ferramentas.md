@@ -12,6 +12,9 @@ O [Netbeans](https://netbeans.org/) é uma ótima IDE para trabalhar com PHP, HT
 - :paperclip: Plugin [Zen Coding](http://plugins.netbeans.org/plugin/41792/zen-coding), uma forma de escrever HTML de forma abreviada. Aprenda a [Abbreviations Syntax](https://docs.emmet.io/abbreviations/syntax/)
 - :paperclip: Plugin [PHP Enhancements](http://plugins.netbeans.org/plugin/51791/php-enhancements) para fazer a conversão para HTML entities e vice versa
 
+*Atalhos NetBeans*
+- Ctrl + J = Adicionar seleção para a próxima ocorrencia
+
 O [Visual Studio Code](https://code.visualstudio.com/) é mais uma opção.
 
 O [PHPStorm](https://www.jetbrains.com/phpstorm/) é uma IDE paga, porém muito interessante.
