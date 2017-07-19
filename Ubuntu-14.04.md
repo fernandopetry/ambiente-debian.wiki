@@ -29,3 +29,6 @@ sudo a2enmod php5.6
 
 sudo systemctl restart apache2
 ```
+
+memcache
+redis-server
