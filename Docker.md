@@ -18,6 +18,6 @@ $ sudo add-apt-repository \
    stable"
 
 $ sudo apt-get install docker-ce
-
+$ sudo apt-get install docker.io
 # Linux Mint
 http://linuxbsdos.com/2016/12/13/how-to-install-docker-and-run-docker-containers-on-linux-mint-1818-1/
