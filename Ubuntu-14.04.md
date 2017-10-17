@@ -19,7 +19,7 @@ sudo apt-get install -y mysql-server
 # After running this command, select (Y), option 2, then (Y) for the rest of the prompts.
 sudo mysql_secure_installation
 
-sudo apt install -y php5.6 libapache2-mod-php5.6 php5.6-curl php5.6-gd php5.6-mbstring php5.6-mcrypt php5.6-mysql php5.6-xml php5.6-xmlrpc php5.6-phalcon php5.6-imagick php5.6-memcache php5.6-memcached
+sudo apt install -y php5.6 libapache2-mod-php5.6 php5.6-curl php5.6-gd php5.6-mbstring php5.6-mcrypt php5.6-mysql php5.6-xml php5.6-xmlrpc php5.6-phalcon php5.6-imagick php5.6-memcache php5.6-memcached php5.6-redis
 
 # This will, and should, return a "does not exist!" message.
 sudo a2dismod php7.0
